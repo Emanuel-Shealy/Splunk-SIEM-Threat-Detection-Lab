@@ -1,6 +1,6 @@
 # Splunk SIEM Threat Detection Lab
 
-A single-laptop security lab where I collect Sysmon telemetry in Splunk Enterprise, simulate a multi-stage attack against my own machine, and write SPL detections mapped to MITRE ATT&CK that catch each stage.
+A single-laptop security lab where I collect Sysmon telemetry in Splunk Enterprise, simulate a multi-stage attack against my own machine, and write SPL detections mapped to MITRE ATTACK that catch each stage.
 
 ## Goals
 
