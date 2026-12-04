@@ -116,8 +116,6 @@ I try to be honest about what these detections miss:
 ```
 README.md
 incident-report.md
-/detections        one .spl file per detection
-/dashboards        dashboard JSON export
 /screenshots
 ```
 
