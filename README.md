@@ -103,12 +103,6 @@ I try to be honest about what these detections miss:
 - Sysmon config choices affect what is logged; a different config may miss events (or add noise)
 - This is a single-host lab with no network sensor, so there is no network-level detection
 
-## What I learned
-
-- [Your own takeaways, for example: how Sysmon events map to ATT&CK techniques]
-- [Troubleshooting ingestion and field extraction]
-- [Tuning to reduce noise without hiding real activity]
-
 ## Repo layout
 
 ```
